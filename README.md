@@ -10,7 +10,7 @@ This repository contains the full research and experimental results for the proj
 * To evaluate the performance of **Burp Suite** (Manual) and **OWASP ZAP** (Automated).
 * To identify specific vulnerabilities, such as business logic flaws, that automated tools frequently fail to detect.
 
-## 🛠️ Methodology & Tools
+##  Methodology & Tools
 * **Target Application:** [OWASP Juice Shop](https://owasp.org/www-project-juice-shop/) (Local Docker Environment).
 * **Automated Scanner:** OWASP ZAP (Active Scan).
 * **Manual Testing:** Burp Suite Community Edition (Interception, Repeater).

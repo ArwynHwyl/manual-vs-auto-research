@@ -1,11 +1,11 @@
-# 🔍 Vulnerability Assessment: Manual vs. Automated Analysis
+#  Vulnerability Assessment: Manual vs. Automated Analysis
 ### **A Comparative Study using OWASP Juice Shop**
 
 This repository contains the full research and experimental results for the project **"Vulnerability Assessment: A comparative analysis of manual penetration testing versus automated scanning using OWASP ZAP"**. The study demonstrates the critical necessity of manual analysis in identifying complex logic flaws that automated tools often overlook.
 
 ---
 
-## 🎯 Research Objectives
+##  Research Objectives
 * To compare the effectiveness of **Manual Penetration Testing** versus **Automated Scanning** in identifying web vulnerabilities.
 * To evaluate the performance of **Burp Suite** (Manual) and **OWASP ZAP** (Automated).
 * To identify specific vulnerabilities, such as business logic flaws, that automated tools frequently fail to detect.
@@ -18,7 +18,7 @@ This repository contains the full research and experimental results for the proj
 
 ---
 
-## 📊 Experimental Results Summary
+##  Experimental Results Summary
 
 ### **1. Automated Scanning (OWASP ZAP)**
 * **Total Duration:** 2 minutes 52 seconds (210 requests).
@@ -35,7 +35,7 @@ This repository contains the full research and experimental results for the proj
 
 ---
 
-## 📈 Comparative Matrix
+##  Comparative Matrix
 
 | Metric | Automated (OWASP ZAP) | Manual (Burp Suite) |
 | :--- | :--- | :--- |
@@ -46,14 +46,14 @@ This repository contains the full research and experimental results for the proj
 
 ---
 
-## 💡 Technical Recommendation: The Hybrid Approach
+##  Technical Recommendation: The Hybrid Approach
 The study concludes that a **Hybrid Security Testing Strategy** is the only way to achieve maximum security assurance. 
 * **Automated Scanning:** Recommended for rapid identification of common vulnerabilities and integration into CI/CD pipelines.
 * **Manual Testing:** Essential for final audit phases, specifically for critical modules like authentication and authorization.
 
 ---
 
-## 👨‍💻 Author
+##  Author
 **Sattaya Mingsanthia**
 * Software Engineering (International Program), CAMT, Chiang Mai University
 
